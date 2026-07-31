@@ -71,9 +71,8 @@ trusted to describe the software as it is, rather than as it is meant to become.
 
 - **Local first.** Data belongs on the device and on a Sandbox Server you own.
 - **Stations, not applications.** Modules of one system, not rented silos.
-- **Cryptographic identity.** Identity is held as keys on your own hardware rather than as an
-  account on a server belonging to someone else. Federation between machines is available and
-  optional.
+- **Identity is yours.** You hold cryptographic keys on your own hardware. There is no account on
+  anyone else's server. Federation between machines is optional.
 - **Honest status.** A specification says when the code behind it does not yet exist, and the audits
   name documentation that has drifted from the software it describes.
 
