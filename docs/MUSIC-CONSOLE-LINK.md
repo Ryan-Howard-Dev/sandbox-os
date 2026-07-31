@@ -33,7 +33,9 @@ Do **not** mix OS manifesto docs into the music repo unless you want release noi
 GET/PUT  /api/device/secrets     — cross-device keys (extend for social prefs)
 POST     /api/taste/share        — signed public payloads (template for listings)
 GET      /api/taste/:id
-WS       /peer-sync              — multi-device session (not friend federation yet)
+WS       /peer-sync              — playback-state mirroring + remote control between your own
+                                   devices; relays no file bytes, replicates no locker content
+                                   (locker blobs go over /api/locker/*). Not friend federation.
 GET/POST /api/social/outbox      — v0 local household posts / shares (shipped)
 GET      /api/social/threads…    — v0 local DMs (plaintext; not E2E yet)
 GET/POST /api/marketplace/listings — v0 local listings (shipped)

@@ -42,9 +42,9 @@ This matrix maps the constitutional capabilities of tier34 against the reality o
 | Capability | Status | Notes |
 | --- | --- | --- |
 | **Health Probe** | Shipped | Reachability only; no user data. |
-| **Locker** | Shipped | Manifests and content-addressed blobs. |
+| **Locker** | Shipped | Manifests and content-addressed blobs. This is the capability that replicates locker *files* between devices, over HTTP `GET/POST /api/locker/manifest` and `GET/PUT /api/locker/blob/:hash` — not Peer Sync. |
 | **Device Secrets** | Shipped | Distinct from Vault E2EE payloads. |
-| **Peer Sync** | Shipped | WebSocket multi-device sessions. |
+| **Peer Sync** | Shipped (playback-state mirroring) | `WS /peer-sync?room=`. Mirrors **what is currently playing** across a household's devices and relays remote-control commands: the room host broadcasts `sync_state`, remotes send `command` back to the host. The relay is stateless and forwards no file bytes — it does **not** replicate locker audio, manifests, or any stored data, and it is not session handoff. Blob replication is the **Locker** row above. |
 | **Outbox** | v0 Local | Basic publishing; lacks cryptographic signatures. |
 | **Messages** | v0 Local | Stored as plaintext on disk today. |
 | **E2E DMs** | Planned | Replaces v0 plaintext messaging. |
@@ -97,7 +97,7 @@ tier34 provides household infrastructure through capability contracts rather tha
 | **Federation** | 501 (Not implemented) |
 | **Outbox signatures** | Planned |
 | **Mailbox encryption** | Planned |
-| **Extraction** | In progress |
+| **Extraction** | Not started — module boundary documented, package not extracted. Blocked on the second-station hard dependency: per `sandbox-os-core/docs/TIER34-EXTRACTION.md` the trigger is two or more stations depending on shared server code, and today only Music does. No `sandbox-server` package exists in any repo. Matches [BUILT-IN-TIER34.md](./BUILT-IN-TIER34.md) Appendix A. |
 | **Engineering specs** | Stub |
 
 ## 9. Documentation Map
