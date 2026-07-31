@@ -1,56 +1,93 @@
 # Sandbox OS
 
-**Public documentation portfolio** for a sovereign operating environment: stations (Music, Browser, Builder, Social, Marketplace, …), household **Sandbox Server (tier34)**, and **Spread** install — not an app store of wrappers.
+**Public documentation for an operating system built around stations** — Music, Browser, Builder,
+Social, Marketplace and others — together with the household **Sandbox Server (`tier34`)** and
+**Spread**, the installation mechanism. It is not an app store of wrappers around web pages.
 
-This repository is **architecture, decisions, and documentation practice**. Runnable shell / ISO / Spread Host live in a separate private platform tree (`sandbox-os-core`) until that tree is cleaned for release.
+This repository holds the architecture, the decisions behind it, and the documentation practice used
+to keep both honest. The runnable parts — the shell, the ISO and the Spread host — live in a
+separate private tree (`sandbox-os-core`) until that tree is ready for release.
 
-| Project | Public? | Role |
-|---------|---------|------|
-| **[Sandbox Music](https://github.com/Ryan-Howard-Dev/sovereign-music-console)** | Yes | Shipped station + tier34 server + ADRs + multi-pass audit |
-| **Sandbox OS** (this repo) | Yes | Vision, decisions, platform specs, audit Pass 1–2 |
-| **Sandbox Conduit** (Builder) | Private product | Creative stations / Tide browser (documented via link notes) |
-| **sandbox-os-core** | Private for now | Bootable shell, ISO, Spread Host (audited; not published yet) |
+## What a station is
 
-## Start here (Diátaxis)
+A conventional desktop presents a screen of separate programs and leaves the person using it to work
+out which combination performs the task in hand. A station is the task itself, with everything
+needed to complete it gathered in one place, governed by a written specification setting out what it
+may do, what it may store, and what it must never send elsewhere.
 
-| Need | Go to |
-|------|--------|
-| **Explanation** — why Sandbox OS | [docs/VISION.md](./docs/VISION.md) · [docs/diataxis.md](./docs/diataxis.md) |
-| **Reference** — immutable decisions | [docs/DECISIONS.md](./docs/DECISIONS.md) |
-| **How-to** — WSL / tier34 bench | [docs/WSL-DEV-SETUP.md](./docs/WSL-DEV-SETUP.md) · [scripts/wsl/](./scripts/wsl/) |
-| **Practice** — multi-pass audit artifacts | [docs/audit/](./docs/audit/) |
+The consequence is that a station is a module of one system rather than a tenancy in someone else's.
+Nothing about it is rented, and nothing depends on a company continuing to trade.
 
-More index detail: [docs/diataxis.md](./docs/diataxis.md).
+## The Sandbox Server
 
-## Documentation practice (audit)
+Stations share a single small server that you run yourself, on a spare machine, a home server or a
+single-board computer. It keeps a library consistent across your devices by transferring files
+directly between machines on your own network, it searches collections too large for a phone to
+index, and it allows one device to resume what another had begun. Nothing passes through an outside
+service, and the server is optional: without one, each station still works alone.
 
-Pass 1 inventory and Pass 2 subsystem audits (launcher, Spread Host, Conduit provider routing) live under [`docs/audit/`](./docs/audit/). Each Pass 2 analysis separates **Verified Facts**, **Architectural Interpretation**, and **Engineering Assessment**, with machine-readable evidence blocks and confidence ratings (High / Medium / Low / Unknown).
+Its capabilities, including those not yet built, are recorded in
+[TIER34-FOUNDER-BRIEF.md](./docs/TIER34-FOUNDER-BRIEF.md).
 
-| Artifact | Purpose |
+## Projects
+
+| Project | Public | Role |
+|---------|--------|------|
+| **[Sandbox Audio](https://github.com/Ryan-Howard-Dev/sandbox-audio)** | Yes | The shipped station — music, podcasts and audiobooks — with the `tier34` server, architecture records and a multi-pass audit |
+| **Sandbox OS** (this repository) | Yes | Vision, decisions, platform specifications, audit passes 1–2 |
+| **Sandbox Builder** (Conduit) | Source private | Creative stations and the Tide browser; [operator documentation is public](https://github.com/Ryan-Howard-Dev/sandbox-builder-docs) |
+| **sandbox-os-core** | Private for now | The bootable shell, the ISO and the Spread host — audited, not yet published |
+
+## Start here
+
+| What you need | Where to go |
+|---------------|-------------|
+| **Why Sandbox OS exists** | [docs/VISION.md](./docs/VISION.md) · [docs/diataxis.md](./docs/diataxis.md) |
+| **Decisions that are fixed** | [docs/DECISIONS.md](./docs/DECISIONS.md) |
+| **Setting up a development bench** | [docs/WSL-DEV-SETUP.md](./docs/WSL-DEV-SETUP.md) · [scripts/wsl/](./scripts/wsl/) |
+| **How the auditing is done** | [docs/audit/](./docs/audit/) |
+
+A fuller index is in [docs/diataxis.md](./docs/diataxis.md).
+
+## How the documentation is audited
+
+Pass 1 records an inventory; Pass 2 audits individual subsystems — the launcher, the Spread host,
+Conduit's provider routing. Every Pass 2 analysis separates **verified facts** from **architectural
+interpretation** and from **engineering assessment**, carries machine-readable evidence, and rates
+its own confidence as high, medium, low or unknown. The purpose is that a specification can be
+trusted to describe the software as it is, rather than as it is meant to become.
+
+| Document | Purpose |
 |----------|---------|
-| [documentation-manifest.md](./docs/audit/documentation-manifest.md) | Master TOC of docs |
-| [BUILT-IN-DOCS.md](./docs/BUILT-IN-DOCS.md) | Docs/Sheets station spec (planning only) |
-| [launcher-analysis.md](./docs/audit/launcher-analysis.md) | Node Station Launcher & Daemon |
-| [deployment-analysis.md](./docs/audit/deployment-analysis.md) | Spread Host USB deployment |
-| [provider-analysis.md](./docs/audit/provider-analysis.md) | Conduit provider / model routing |
+| [documentation-manifest.md](./docs/audit/documentation-manifest.md) | Master table of contents |
+| [BUILT-IN-DOCS.md](./docs/BUILT-IN-DOCS.md) | Documents and Sheets station specification (planning only) |
+| [DESIGN-LAYER.md](./docs/DESIGN-LAYER.md) | Themes and the zero-execution manifest (active, v1.0.0) |
+| [SHELL-SPEC.md](./docs/SHELL-SPEC.md) | Shell platform foundation — UI runtime and window manager (active, v1.0.0) |
+| [launcher-analysis.md](./docs/audit/launcher-analysis.md) | Node station launcher and daemon |
+| [deployment-analysis.md](./docs/audit/deployment-analysis.md) | Spread host USB deployment |
+| [provider-analysis.md](./docs/audit/provider-analysis.md) | Conduit provider and model routing |
 
 ## Principles
 
-- **Local-first** — data on device and *your* Sandbox Server  
-- **Stations, not apps** — modules of one OS, not rented silos  
-- **Keys, not accounts** — cryptographic identity; federation optional  
-- **Honest status** — specs say when code is missing; audits call out doc drift  
+- **Local first.** Data belongs on the device and on a Sandbox Server you own.
+- **Stations, not applications.** Modules of one system, not rented silos.
+- **Cryptographic identity.** Identity is held as keys on your own hardware rather than as an
+  account on a server belonging to someone else. Federation between machines is available and
+  optional.
+- **Honest status.** A specification says when the code behind it does not yet exist, and the audits
+  name documentation that has drifted from the software it describes.
 
 ## Status
 
-- **This repo:** public documentation + WSL helper scripts  
-- **Living products:** Sandbox Music (public), Conduit (private)  
-- **Bootable OS chassis:** private until ISO/worktree cleanup — see audit notes on Spread vs “docs only” drift in older architecture text  
+- **This repository:** public documentation and WSL helper scripts.
+- **Shipping:** Sandbox Audio publicly, Sandbox Builder privately.
+- **Bootable system:** private until the ISO and worktree cleanup are finished.
 
 ## Contributing
 
-Doc fixes and issue reports welcome — see [CONTRIBUTING.md](./CONTRIBUTING.md).
+Corrections to the documentation and issue reports are welcome — see
+[CONTRIBUTING.md](./CONTRIBUTING.md).
 
-## License
+## Licence
 
-Documentation and scripts in this repository are licensed under [MIT](./LICENSE).
+The documentation and scripts in this repository are licensed under [MIT](./LICENSE).
