@@ -5,3 +5,7 @@ Thumbs.db
 .env
 .env.*
 .vscode/
+
+# Grant applications are working material, not product docs. Kept out of a public
+# repo: competitive rounds, and an outcome nobody needs recorded forever.
+docs/grants/
