@@ -33,7 +33,7 @@ Its capabilities, including those not yet built, are recorded in
 
 | Project | Public | Role |
 |---------|--------|------|
-| **[Sandbox Audio](https://github.com/Ryan-Howard-Dev/sandbox-audio)** | Yes | The shipped station — music, podcasts and audiobooks — with the `tier34` server, architecture records and a multi-pass audit |
+| **[Sandbox Audio](https://github.com/Ryan-Howard-Dev/sandbox-audio)** | Yes | Beta station with public source and on-device builds — music, podcasts and audiobooks — with the `tier34` server, architecture records and a multi-pass audit |
 | **Sandbox OS** (this repository) | Yes | Vision, decisions, platform specifications, audit passes 1–2 |
 | **Sandbox Builder** (Conduit) | Source private | Creative stations and the Tide browser; [operator documentation is public](https://github.com/Ryan-Howard-Dev/sandbox-builder-docs) |
 | **sandbox-os-core** | Private for now | The bootable shell, the ISO and the Spread host — audited, not yet published |
@@ -79,7 +79,7 @@ trusted to describe the software as it is, rather than as it is meant to become.
 ## Status
 
 - **This repository:** public documentation and WSL helper scripts.
-- **Shipping:** Sandbox Audio publicly, Sandbox Builder privately.
+- **Application status:** Sandbox Audio is beta with public source and on-device builds, not a published release. Sandbox Builder application source remains private; public operator documentation is available.
 - **Bootable system:** private until the ISO and worktree cleanup are finished.
 
 ## Contributing
