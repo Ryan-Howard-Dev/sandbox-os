@@ -38,6 +38,12 @@ Its capabilities, including those not yet built, are recorded in
 | **Sandbox Builder** (Conduit) | Source private | Creative stations and the Tide browser; [operator documentation is public](https://github.com/Ryan-Howard-Dev/sandbox-builder-docs) |
 | **sandbox-os-core** | Private for now | The bootable shell, the ISO and the Spread host — audited, not yet published |
 
+### Build, deployment and runtime (documented architecture)
+
+![Sandbox OS documented build, deployment and runtime flow: WSL2 workbench to private ISO; QEMU testing or private Spread USB path; intended shell, Node launcher, station catalogue and optional tier34 server.](./docs/assets/sandbox-os-architecture.svg)
+
+*Scope:* Public documentation and the July 2026 private-code audit, not a current boot-test result. This does not imply a published ISO, complete installer or production-ready platform. [Build bench](./docs/WSL-DEV-SETUP.md) · [Deployment audit](./docs/audit/deployment-analysis.md) · [Launcher audit](./docs/audit/launcher-analysis.md) · [tier34 status](./docs/TIER34-FOUNDER-BRIEF.md).
+
 ## Start here
 
 | What you need | Where to go |
@@ -62,7 +68,7 @@ trusted to describe the software as it is, rather than as it is meant to become.
 | [documentation-manifest.md](./docs/audit/documentation-manifest.md) | Master table of contents |
 | [BUILT-IN-DOCS.md](./docs/BUILT-IN-DOCS.md) | Documents and Sheets station specification (planning only) |
 | [DESIGN-LAYER.md](./docs/DESIGN-LAYER.md) | Themes and the zero-execution manifest (active, v1.0.0) |
-| [SHELL-SPEC.md](./docs/SHELL-SPEC.md) | Shell platform foundation — UI runtime and window manager (active, v1.0.0) |
+| [BUILT-IN-PLATFORM.md](./docs/BUILT-IN-PLATFORM.md) | Public platform design overview — shell and stations; the detailed Shell specification is not available at its indexed path |
 | [launcher-analysis.md](./docs/audit/launcher-analysis.md) | Node station launcher and daemon |
 | [deployment-analysis.md](./docs/audit/deployment-analysis.md) | Spread host USB deployment |
 | [provider-analysis.md](./docs/audit/provider-analysis.md) | Conduit provider and model routing |
