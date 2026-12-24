@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1240" width="1200" height="1240" role="img" aria-labelledby="title desc">
+  <title id="title">Sandbox OS: documented build, deployment and runtime architecture</title>
+  <desc id="desc">Public Windows/WSL2 setup documentation leads to the private Sandbox OS ISO. QEMU is the documented test route. The audited private Spread host prepares the bootable USB target. The intended boot flow leads to a private labwc or sway shell session, its Node.js launcher and Home UI, and the configured station catalogue and launch helper, with an optional Audio-linked tier34 server. This is based on public documentation and the July 2026 private-code audit, not live boot verification.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#486476"/></marker></defs>
+  <style>
+    text {font-family:Arial,Helvetica,sans-serif; fill:#172C44}
+    .section {fill:#EAF4F4;stroke:#B4CDD1;stroke-width:2;rx:20}
+    .sc {font-size:21px; font-weight:700; letter-spacing:1px; fill:#205A65}
+    .node {fill:#FFFFFF;stroke:#4F687E;stroke-width:2;rx:14}
+    .nt {font-size:24px;font-weight:700;text-anchor:middle}
+    .sub {font-size:19px;fill:#44576B;text-anchor:middle}
+    .edge {fill:none;stroke:#486476;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#arrow)}
+    .dash {stroke-dasharray:10 8}
+  </style>
+  <rect width="1200" height="1240" fill="#F8FAFC"/>
+  <text x="55" y="71" font-size="48" font-weight="700">Sandbox OS</text>
+  <text x="55" y="111" font-size="27" fill="#41576D">Documented build, deployment and runtime architecture</text>
+  <text x="55" y="139" font-size="19" fill="#556879">Public documentation and July 2026 private-code audit · not live boot verification</text>
+  <rect class="section" x="45" y="167" width="1110" height="195"/><text class="sc" x="72" y="202">01  BUILD BENCH</text>
+  <rect class="node" x="90" y="231" width="470" height="90"/><text class="nt" x="325" y="267">Windows / WSL2 development bench</text><text class="sub" x="325" y="295">Public setup documentation</text>
+  <rect class="node" x="700" y="231" width="410" height="90"/><text class="nt" x="905" y="267">Sandbox OS ISO</text><text class="sub" x="905" y="295">Private build artefact</text>
+  <path class="edge" d="M560 276H700"/>
+  <rect class="section" x="45" y="385" width="1110" height="282"/><text class="sc" x="72" y="420">02  TEST AND DEPLOYMENT</text>
+  <path class="edge" d="M905 321V446H325V474"/><path class="edge" d="M905 446V474"/>
+  <rect class="node" x="90" y="474" width="470" height="84"/><text class="nt" x="325" y="507">QEMU boot testing</text><text class="sub" x="325" y="534">Documented workflow</text>
+  <rect class="node" x="700" y="474" width="410" height="84"/><text class="nt" x="905" y="507">Spread host</text><text class="sub" x="905" y="534">Private, audited deployment path</text>
+  <path class="edge" d="M905 558V586"/>
+  <rect class="node" x="700" y="586" width="410" height="65"/><text class="nt" x="905" y="614">Bootable USB image</text><text class="sub" x="905" y="638">Documented target</text>
+  <rect class="section" x="45" y="690" width="1110" height="477"/><text class="sc" x="72" y="726">03  DOCUMENTED RUNTIME</text>
+  <path class="edge dash" d="M905 651V747H600V773"/><text x="920" y="704" font-size="17" fill="#44576B">Intended boot flow</text>
+  <rect class="node" x="340" y="773" width="520" height="88"/><text class="nt" x="600" y="808">Private shell session</text><text class="sub" x="600" y="836">labwc or sway</text>
+  <path class="edge" d="M600 861V891"/>
+  <rect class="node" x="340" y="891" width="520" height="88"/><text class="nt" x="600" y="926">Node.js launcher + Home UI</text><text class="sub" x="600" y="954">Audited temporary browser shell</text>
+  <path class="edge" d="M600 979V1009H325V1043"/><path class="edge dash" d="M600 1009H905V1043"/><text x="922" y="1032" font-size="17" fill="#44576B">Optional network</text>
+  <rect class="node" x="90" y="1043" width="470" height="91"/><text class="nt" x="325" y="1079">Station catalogue + launch helper</text><text class="sub" x="325" y="1107">Configured station routes</text>
+  <rect class="node" x="700" y="1043" width="410" height="91" stroke-dasharray="10 8"/><text class="nt" x="905" y="1079">tier34 server</text><text class="sub" x="905" y="1107">Optional Audio-linked implementation</text>
+  <text x="55" y="1205" font-size="18" fill="#53697A">Scope: documented architecture, not a published ISO or a production-ready installer.</text>
+</svg>
