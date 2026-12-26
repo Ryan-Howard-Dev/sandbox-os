@@ -88,6 +88,17 @@ trusted to describe the software as it is, rather than as it is meant to become.
 - **Application status:** Sandbox Audio is beta with public source and on-device builds, not a published release. Sandbox Builder application source remains private; public operator documentation is available.
 - **Bootable system:** private until the ISO and worktree cleanup are finished.
 
+## Evidence-linked open issues
+
+These documented July 2026 discrepancies remain open as of 26 December 2026. They are historical audit observations, not current native reproduction results.
+
+| Issue | Recorded concern | Evidence and next verification |
+|---|---|---|
+| [#1 — Spread documentation status drift](https://github.com/Ryan-Howard-Dev/sandbox-os/issues/1) | The architecture description and documented host tooling disagree. | [Deployment analysis](./docs/audit/deployment-analysis.md). Reconcile against the authorised current private core when available. |
+| [#2 — Launcher catalogue / grid discrepancy](https://github.com/Ryan-Howard-Dev/sandbox-os/issues/2) | The audited catalogue included Mail/VPN without corresponding complete grid/loader paths. | [Launcher analysis](./docs/audit/launcher-analysis.md). Reproduce against the authorised current private launcher before declaring a fix. |
+
+No issue is closed by this documentation, and no installable ISO or private runtime acceptance is inferred.
+
 ## Contributing
 
 Corrections to the documentation and issue reports are welcome — see
