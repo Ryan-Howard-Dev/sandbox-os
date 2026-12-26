@@ -67,7 +67,7 @@ trusted to describe the software as it is, rather than as it is meant to become.
 |----------|---------|
 | [documentation-manifest.md](./docs/audit/documentation-manifest.md) | Master table of contents |
 | [BUILT-IN-DOCS.md](./docs/BUILT-IN-DOCS.md) | Documents and Sheets station specification (planning only) |
-| [DESIGN-LAYER.md](./docs/DESIGN-LAYER.md) | Themes and the zero-execution manifest (active, v1.0.0) |
+| Design Layer (indexed source unavailable at documented path) | Themes and the zero-execution manifest; historical description, current status unverified |
 | [BUILT-IN-PLATFORM.md](./docs/BUILT-IN-PLATFORM.md) | Public platform design overview — shell and stations; the detailed Shell specification is not available at its indexed path |
 | [launcher-analysis.md](./docs/audit/launcher-analysis.md) | Node station launcher and daemon |
 | [deployment-analysis.md](./docs/audit/deployment-analysis.md) | Spread host USB deployment |
