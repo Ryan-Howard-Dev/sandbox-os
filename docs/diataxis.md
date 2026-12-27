@@ -24,8 +24,8 @@ This repository’s documentation is organized roughly along [Diátaxis](https:/
 |-----|--------|
 | [DECISIONS.md](./DECISIONS.md) | Immutable architecture choices (ADR-style) |
 | [BUILT-IN-PLATFORM.md](./BUILT-IN-PLATFORM.md) | Sandbox OS Platform Constitution v1 — 14 Binding Platform Principles, governance hierarchy (D-027), constitutional semver policy (D-028) |
-| [COMPONENT-CONSTITUTION-TEMPLATE.md](./COMPONENT-CONSTITUTION-TEMPLATE.md) | Canonical 11-section structure for component constitutional specs (Station, Platform Service, Platform Foundation); Document Metadata versioning policy (D-028) |
-| [STATION-CONSTITUTION-TEMPLATE.md](./STATION-CONSTITUTION-TEMPLATE.md) | Superseded — redirects to component template (D-026) |
+| COMPONENT-CONSTITUTION-TEMPLATE.md (indexed source unavailable) | Canonical 11-section structure for component constitutional specs (Station, Platform Service, Platform Foundation); Document Metadata versioning policy (D-028) |
+| STATION-CONSTITUTION-TEMPLATE.md (indexed source unavailable) | Superseded — redirects to component template (D-026) |
 | [engineering/README.md](./engineering/README.md) | Engineering layer index — APIs, schemas, state machines (below constitutions, above reference code) |
 | [engineering/ENGINEERING-SPEC-TEMPLATE.md](./engineering/ENGINEERING-SPEC-TEMPLATE.md) | Canonical structure for engineering specifications |
 | [engineering/tide/](./engineering/tide/) | Tide engineering specs (IPC, dashboard, privacy, webview adapter, …) |
@@ -42,9 +42,9 @@ This repository’s documentation is organized roughly along [Diátaxis](https:/
 | [GHOST-SPEC.md](./GHOST-SPEC.md) | Ghost — sovereign overlay Platform Foundation v1.0.0 Active (D-037) |
 | [engineering/conduit/](./engineering/conduit/) | Conduit engineering specs (stub — inference runtime, model manifest, resource limits, embedding format) |
 | [engineering/capability-registry/](./engineering/capability-registry/) | Capability Registry engineering specs (stub — uri-schema, registration-wire-format, semver-negotiation, json-schema-catalog; D-043) |
-| [BUILT-IN-CAPABILITY-REGISTRY.md](./BUILT-IN-CAPABILITY-REGISTRY.md) | Capability Registry — Global Capability Registry Platform Foundation v1.0.0 Active (D-043) |
-| [CONDUIT-SPEC.md](./CONDUIT-SPEC.md) | Conduit — Local Reasoning & AI Engine Platform Foundation v1.0.0 Active (D-038) |
-| [SHELL-SPEC.md](./SHELL-SPEC.md) | Shell — Unified UI Runtime & Window Manager Platform Foundation v1.0.0 Active (D-039) |
+| BUILT-IN-CAPABILITY-REGISTRY.md (indexed source unavailable) | Capability Registry — Global Capability Registry Platform Foundation v1.0.0 Active (D-043) |
+| CONDUIT-SPEC.md (indexed source unavailable) | Conduit — Local Reasoning & AI Engine Platform Foundation v1.0.0 Active (D-038) |
+| SHELL-SPEC.md (indexed source unavailable) | Shell — Unified UI Runtime & Window Manager Platform Foundation v1.0.0 Active (D-039) |
 | [TIER34-INDEX.md](./TIER34-INDEX.md) | Cross-repo navigation hub for Sandbox Server / tier34 |
 | [INFRASTRUCTURE-MARKET-CONTEXT.md](./INFRASTRUCTURE-MARKET-CONTEXT.md) | Decentralized systems & enterprise alignment — DePIN, DeFi, L1/L2, regulatory drivers (D-042) |
 | [GLOSSARY.md](./GLOSSARY.md) | Shared terms |
@@ -69,13 +69,13 @@ This repository’s documentation is organized roughly along [Diátaxis](https:/
 | [BUILT-IN-HARVEST.md](./BUILT-IN-HARVEST.md) | Harvest — sovereign web extraction Platform Service v1.0.0 Active (D-045); pipeline, Sandbox Scraper API, Tide boundary |
 | [BUILT-IN-ARCHIVE.md](./BUILT-IN-ARCHIVE.md) | Archive — offline preservation Platform Service v1.0.0 Active (D-046); private Internet Archive; Replay Fidelity invariant |
 | [INDEX-SPEC.md](./INDEX-SPEC.md) | Index — Derived Knowledge Graph & Search Platform Foundation v1.0.0 Active (D-041); `QueryIndex`/`RebuildIndex`/`IngestMetadata`; Conduit `EmbedText` vectors |
-| [BUILT-IN-CAPABILITY-REGISTRY.md](./BUILT-IN-CAPABILITY-REGISTRY.md) | Capability Registry — Global Capability Registry Platform Foundation v1.0.0 Active (D-043); RegisterCapability/ResolveCapability/VerifyCapability/RevokeCapability; Vault trust anchor; fail-closed validation |
+| BUILT-IN-CAPABILITY-REGISTRY.md (indexed source unavailable) | Capability Registry — Global Capability Registry Platform Foundation v1.0.0 Active (D-043); RegisterCapability/ResolveCapability/VerifyCapability/RevokeCapability; Vault trust anchor; fail-closed validation |
 | [engineering/capability-registry/](./engineering/capability-registry/) | Capability Registry engineering specs (stub — uri-schema, registration-wire-format, semver-negotiation, json-schema-catalog) |
 | [BUILT-IN-INDEX.md](./BUILT-IN-INDEX.md) | Index — legacy constitutional draft v0.2 (superseded as primary Active spec by INDEX-SPEC; retained with pointer banner) |
 | [BUILT-IN-SPREAD.md](./BUILT-IN-SPREAD.md) | Spread — adoption/deployment Platform Service v1.0.0 (Hydra model, 8 binding invariants, capability contracts) |
 | [BUILT-IN-FOOTPRINT.md](./BUILT-IN-FOOTPRINT.md) | Footprint — on-disk residency **Proposal** v0.1.0 (**nothing implemented, no ADR**); one read-only compressed image per component, mount-on-demand, per-file and per-device-class compression policy, compress-on-idle rejected |
 | [BUILT-IN-TIER34.md](./BUILT-IN-TIER34.md) | tier34 — household Sandbox Server Platform Foundation v1.0.0 Active (D-047); sync transport, zero-knowledge Vault boundary, eight invariants |
-| [CONDUIT-SPEC.md](./CONDUIT-SPEC.md) | Conduit — Local Reasoning & AI Engine Platform Foundation v1.0.0 Active (100% local default, zero prompt exfiltration, RunInference/EmbedText; D-038) |
+| CONDUIT-SPEC.md (indexed source unavailable) | Conduit — Local Reasoning & AI Engine Platform Foundation v1.0.0 Active (100% local default, zero prompt exfiltration, RunInference/EmbedText; D-038) |
 | [TIER34-FOUNDER-BRIEF.md](./TIER34-FOUNDER-BRIEF.md) | Founder brief — tier34 executive summary (implementation matrix, architectural debt, platform relationships) |
 | [TIER34-INDEX.md](./TIER34-INDEX.md) | Cross-repo tier34 documentation map |
 | [VAULT-PASSWORDS.md](./VAULT-PASSWORDS.md) | Vault summary — data model overview, phased checklist (detail in [engineering/vault/](./engineering/vault/)) |
@@ -84,8 +84,8 @@ This repository’s documentation is organized roughly along [Diátaxis](https:/
 | [THREAT-MODEL-TARGETED.md](./THREAT-MODEL-TARGETED.md) | Adversary model |
 | [ETHICS-AND-ECONOMICS.md](./ETHICS-AND-ECONOMICS.md) | Hosted vs self-host |
 | [CHRONICLE.md](./CHRONICLE.md) | Design conversation chronicle |
-| [DESIGN-LAYER.md](./DESIGN-LAYER.md) | Design Layer — presentation decoupling, zero-execution themes, tier34 P2P distribution (Active v1.0.0; D-031); Shell implements ApplyDesign |
-| [SHELL-SPEC.md](./SHELL-SPEC.md) | Shell Platform Foundation v1.0.0 Active — unified UI runtime, window manager, LaunchStation/ApplyDesign/LockSession (D-039) |
+| DESIGN-LAYER.md (indexed source unavailable) | Design Layer — presentation decoupling, zero-execution themes, tier34 P2P distribution (Active v1.0.0; D-031); Shell implements ApplyDesign |
+| SHELL-SPEC.md (indexed source unavailable) | Shell Platform Foundation v1.0.0 Active — unified UI runtime, window manager, LaunchStation/ApplyDesign/LockSession (D-039) |
 | [SOCIAL-STATION.md](./SOCIAL-STATION.md) | Social station architectural spec v1.0.1 — outbox feed, chronological invariants, Vault signing, explicit federation; §7 Video separation (D-033, D-035) |
 | [VIDEO-STATION.md](./VIDEO-STATION.md) | Video station architectural spec v1.0.1 — sovereign media, CSAM/safety invariants, anti-algorithm feeds, P2P streaming, Vault signing; §7 Social separation (D-034, D-035) |
 
@@ -95,7 +95,7 @@ This repository’s documentation is organized roughly along [Diátaxis](https:/
 |-----|--------|
 | [audit/](./audit/) | Multi-pass audit: inventory, interfaces, evidence, confidence |
 | [MUSIC-CONSOLE-LINK.md](./MUSIC-CONSOLE-LINK.md) | Cross-repo map to Sandbox Music |
-| [CONDUIT-LINK.md](./CONDUIT-LINK.md) | Cross-repo map to Conduit **Builder** repo; constitutional authority for Local Reasoning is [CONDUIT-SPEC.md](./CONDUIT-SPEC.md) |
+| [CONDUIT-LINK.md](./CONDUIT-LINK.md) | Cross-repo map to Conduit **Builder** repo; constitutional authority for Local Reasoning is CONDUIT-SPEC.md (indexed source unavailable) |
 
 ## Status discipline
 
