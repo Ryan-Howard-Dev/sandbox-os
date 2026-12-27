@@ -17,6 +17,13 @@ MUSIC_REPO="/mnt/c/Users/RH/Downloads/sovereign-music-console"
 SERVICE_NAME="tier34"
 NODE_MAJOR=22
 
+# Refuse before any installation or service changes if the existing checkout
+# is not present. This helper does not create or discover a replacement repo.
+if [[ ! -d "$MUSIC_REPO" || ! -f "$MUSIC_REPO/package.json" ]]; then
+  printf 'Sandbox dev bench checkout or package.json missing: %s\n' "$MUSIC_REPO" >&2
+  exit 2
+fi
+
 echo "==> Sandbox WSL dev bench setup"
 
 # --- Node 22 (tier34 needs node:sqlite) ---
