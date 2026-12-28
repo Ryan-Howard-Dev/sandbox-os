@@ -46,7 +46,7 @@ Use this index to find tier34 (Sandbox Server) documentation across **sandbox-os
 | 1 | Everyone | [BUILT-IN-TIER34.md](./BUILT-IN-TIER34.md) — constitutional role, boundaries, invariants |
 | 2 | Architects | [DECISIONS.md](./DECISIONS.md) — D-003 (one hub), D-020 (Vault zero-knowledge), D-029 (this spec) |
 | 3 | Platform API designers | [PLATFORM-API.md](../sandbox-os-core/docs/PLATFORM-API.md) — outbox, messages, marketplace model |
-| 4 | Operators | [../sovereign-music-console/TIER34.md](../sovereign-music-console/TIER34.md) — run server, endpoints |
+| 4 | Operators | [Sandbox Audio / TIER34.md](https://github.com/Ryan-Howard-Dev/sandbox-audio/blob/main/TIER34.md) — run server, endpoints |
 | 5 | Implementers | [TIER34-EXTRACTION.md](../sandbox-os-core/docs/TIER34-EXTRACTION.md) — what extracts vs stays in Music |
 | 6 | Dev bench (Windows) | [WSL-DEV-SETUP.md](./WSL-DEV-SETUP.md) — systemd tier34 on :3001 |
 | 7 | Cross-repo map | [MUSIC-CONSOLE-LINK.md](./MUSIC-CONSOLE-LINK.md) — shipped vs not shipped APIs |
@@ -94,9 +94,9 @@ Use this index to find tier34 (Sandbox Server) documentation across **sandbox-os
 
 | Doc | Path | Role |
 |-----|------|------|
-| Operator guide | [../sovereign-music-console/TIER34.md](../sovereign-music-console/TIER34.md) | Quick start, port 3001 endpoints, env |
-| Locker sync | [../sovereign-music-console/LOCKER_SYNC.md](../sovereign-music-console/LOCKER_SYNC.md) | Manifest/blob replication protocol |
-| Self-host | [../sovereign-music-console/SELF_HOST.md](../sovereign-music-console/SELF_HOST.md) | Deployment on Pi/VPS/LAN |
+| Operator guide | [Sandbox Audio / TIER34.md](https://github.com/Ryan-Howard-Dev/sandbox-audio/blob/main/TIER34.md) | Quick start, port 3001 endpoints, env |
+| Locker sync | [Sandbox Audio / LOCKER_SYNC.md](https://github.com/Ryan-Howard-Dev/sandbox-audio/blob/main/LOCKER_SYNC.md) | Manifest/blob replication protocol |
+| Self-host | [Sandbox Audio / SELF_HOST.md](https://github.com/Ryan-Howard-Dev/sandbox-audio/blob/main/SELF_HOST.md) | Deployment on Pi/VPS/LAN |
 | Architecture | [../sovereign-music-console/docs/sandbox-architecture.md](../sovereign-music-console/docs/sandbox-architecture.md) | Music station ↔ tier34 relationship |
 | Overlay network | [../sovereign-music-console/docs/overlay-network.md](../sovereign-music-console/docs/overlay-network.md) | Network overlay sketches |
 | Validation | [../sovereign-music-console/docs/tier34-validation.md](../sovereign-music-console/docs/tier34-validation.md) | Server validation suite |
