@@ -97,11 +97,11 @@ Use this index to find tier34 (Sandbox Server) documentation across **sandbox-os
 | Operator guide | [Sandbox Audio / TIER34.md](https://github.com/Ryan-Howard-Dev/sandbox-audio/blob/main/TIER34.md) | Quick start, port 3001 endpoints, env |
 | Locker sync | [Sandbox Audio / LOCKER_SYNC.md](https://github.com/Ryan-Howard-Dev/sandbox-audio/blob/main/LOCKER_SYNC.md) | Manifest/blob replication protocol |
 | Self-host | [Sandbox Audio / SELF_HOST.md](https://github.com/Ryan-Howard-Dev/sandbox-audio/blob/main/SELF_HOST.md) | Deployment on Pi/VPS/LAN |
-| Architecture | [../sovereign-music-console/docs/sandbox-architecture.md](../sovereign-music-console/docs/sandbox-architecture.md) | Music station ↔ tier34 relationship |
-| Overlay network | [../sovereign-music-console/docs/overlay-network.md](../sovereign-music-console/docs/overlay-network.md) | Network overlay sketches |
-| Validation | [../sovereign-music-console/docs/tier34-validation.md](../sovereign-music-console/docs/tier34-validation.md) | Server validation suite |
-| ADR bundled tier34 | [../sovereign-music-console/adr/003-bundled-tier34-tauri-desktop.md](../sovereign-music-console/adr/003-bundled-tier34-tauri-desktop.md) | Desktop bundles local tier34 |
-| Audits | [../sovereign-music-console/docs/audit/](../sovereign-music-console/docs/audit/) | Deployment, launcher, library invariants |
+| Architecture | [Sandbox Audio / sandbox-architecture.md](https://github.com/Ryan-Howard-Dev/sandbox-audio/blob/main/docs/sandbox-architecture.md) | Music station ↔ tier34 relationship |
+| Overlay network | [Sandbox Audio / overlay-network.md](https://github.com/Ryan-Howard-Dev/sandbox-audio/blob/main/docs/overlay-network.md) | Network overlay sketches |
+| Validation | [Sandbox Audio / tier34-validation.md](https://github.com/Ryan-Howard-Dev/sandbox-audio/blob/main/docs/tier34-validation.md) | Server validation suite |
+| ADR bundled tier34 | [Sandbox Audio / ADR 003](https://github.com/Ryan-Howard-Dev/sandbox-audio/blob/main/adr/003-bundled-tier34-tauri-desktop.md) | Desktop bundles local tier34 |
+| Audits | [Sandbox Audio / audit documents](https://github.com/Ryan-Howard-Dev/sandbox-audio/tree/main/docs/audit) | Deployment, launcher, library invariants |
 
 ### Code locations (Music repo)
 

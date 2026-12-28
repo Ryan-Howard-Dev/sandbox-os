@@ -12,7 +12,7 @@ Write-Host "==> systemd tier34 (system)"
 wsl -d Ubuntu -- sudo systemctl is-active tier34 2>&1
 
 Write-Host "==> port 3001 in WSL"
-wsl -d Ubuntu -- bash -lc "ss -tln | grep 3001 || echo NOT LISTENING"
+wsl -d Ubuntu -- bash -lc "ss -tln | grep -E '^[[:space:]]*[^[:space:]]+[[:space:]]+[^[:space:]]+[[:space:]]+[^[:space:]]+[[:space:]]+[^[:space:]]+:3001[[:space:]]' || echo NOT LISTENING"
 
 Write-Host "==> health from Windows"
 try {
