@@ -55,7 +55,7 @@ The service restart commands below are for the known private workbench only. Fir
 | tier34 status | `wsl -d Ubuntu -- sudo systemctl status tier34` |
 | tier34 restart | `wsl -d Ubuntu -- sudo systemctl restart tier34` |
 | tier34 logs | `wsl -d Ubuntu -- sudo journalctl -u tier34 -f` |
-| Health (Windows browser) | http://localhost:3001 |
+| Health (Windows browser) | http://localhost:3001/health |
 | QEMU version | `wsl -d Ubuntu -- qemu-system-x86_64 --version` |
 
 ## Test boot an ISO (when you have one)
